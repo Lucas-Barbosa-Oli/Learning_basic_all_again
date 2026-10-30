@@ -68,8 +68,9 @@ Arrays são ótimos se você deseja ler elementos aleatórios, pois pode encontr
 Na lista aleatória, como os números são referenciados aleatoriamente, tem que ir de um em um para saber onde cada um se encontra para daí sim, achar o item de escolha.
 
 Tempo de execução de arrays e lista
-            leitura   O(1)  |  O(n)
-            inserção  O(n)  |  O(1)
+            leitura        O(1)  |  O(n)
+            inserção       O(n)  |  O(1)
+            eliminação     O(n)  |  O(1)
 
 O que seria melhor para usar em um algoritmo de finanças onde você coloca os itens e depois quer vê-los?
 Um array pode ser usado para isso se não quiser deixar ordenado, pois vai ser adicionado um item após o outro na questão do uso mas,
