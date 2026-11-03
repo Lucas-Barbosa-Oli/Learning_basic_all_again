@@ -1,12 +1,11 @@
 """Suas tentativas. Abra o gabarito somente depois de praticar."""
 
 def contar_positivos(numeros):
-    raise NotImplementedError("Implemente o exercicio 01")
     total = 0
     for numero in numeros:
         if numero > 0:
             total += 1
-        return total
+    return total
 
 def tem_duplicado(numeros):
     raise NotImplementedError("Implemente o exercicio 02")
