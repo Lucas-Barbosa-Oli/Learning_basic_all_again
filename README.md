@@ -37,6 +37,8 @@ Este repositório documenta minha jornada de reaprendizado. Cada pasta represent
 | **Avançado** | Event loop, performance, patterns, TypeScript, testes (Jest/Vitest), Node.js internals |
 | **Frameworks & libs** | React, Next.js, Vue, Express, NestJS, Vite |
 
+Para retomar a linguagem, siga o [projeto de catálogo de dados](javascript/projetos/catalogo-dados/README.md). A trilha começa em JavaScript, passa por TypeScript e Node.js e inclui exercícios, testes e um simulado para o SAP STAR.
+
 ### Java
 
 | Nível | Tópicos |
