@@ -17,3 +17,5 @@ console.log(ativos.length);
 for (const ativo of ativos) {
     console.log(ativo.origem);
 }
+
+export { };
