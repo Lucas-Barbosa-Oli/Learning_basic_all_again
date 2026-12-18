@@ -4,18 +4,41 @@ const ativos = [
     { id: 3, nome: "Estoque atual", origem: "Datasphere" }
 ];
 
-function buscarPorNome(ativos, consulta) {
-    const termo = consulta.trim().toLowerCase();
-    return ativos.filter(ativo => ativo.nome.toLowerCase().includes(termo));
+// function buscarPorNome(ativos, consulta) {
+//     const termo = consulta.trim().toLowerCase();
+//     return ativos.filter(ativo => ativo.nome.toLowerCase().includes(termo));
+// }
+
+/* function buscarPorOrigem(ativos, origem) {
+    return ativos.filter(ativo => ativo.origem === origem);
+} */
+
+// const resultado = buscarPorOrigem(ativos, "Datasphere");
+
+// console.log(resultado);
+
+// "const encontrados = buscarPorOrigem(ativos,   );"
+// "console.log(encontrados.map(ativo => ativo.nome));"
+
+// function buscarPorId(ativos, id) {
+//     return ativos.find(ativo => ativo.id === id)
+// }
+
+// const resultado = buscarPorId(ativos, 2)
+
+// console.log(resultado)
+
+// function buscarMaioresQue(ativos, numero) {
+//     return ativos.filter(ativo => ativo.id > numero)
+// }
+
+// const resultado = buscarMaioresQue(ativos, 4)
+// console.log(resultado)
+
+function listarNomesPorOrigem(ativos, origem) {
+    return ativos.filter(ativo => ativo.nome.toLowerCase())
 }
 
-const encontrados = buscarPorNome(ativos, "  VENDAS  ");
-console.log(encontrados.map(ativo => ativo.nome));
-
-console.log(ativos[0].nome);
-console.log(ativos.length);
-for (const ativo of ativos) {
-    console.log(ativo.origem);
-}
-
+const resultado = listarNomesPorOrigem(ativos, ativos.origem)
 export { };
+
