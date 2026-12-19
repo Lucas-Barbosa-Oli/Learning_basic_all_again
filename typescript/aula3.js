@@ -35,10 +35,19 @@ const ativos = [
 // const resultado = buscarMaioresQue(ativos, 4)
 // console.log(resultado)
 
-function listarNomesPorOrigem(ativos, origem) {
-    return ativos.filter(ativo => ativo.nome.toLowerCase())
+// function listarNomesPorOrigem(ativos, origem) {
+//     return ativos.filter(ativo => ativo.origem === origem).map(ativo => ativo.nome);
+// }
+
+// const resultado = listarNomesPorOrigem(ativos, "Datasphere")
+// console.log(resultado)
+
+function listarNomesPorId(ativos, numero) {
+    return ativos.filter(ativo => ativo.id > numero).map(ativo => ativo.nome)
 }
 
-const resultado = listarNomesPorOrigem(ativos, ativos.origem)
+const resultado = listarNomesPorId(ativos, 1);
+
+console.log(resultado);
 export { };
 
